@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrightLearn School</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/index.css" />
+</head>
+
+<body>
+    <header class="navbar-main-container fixed-top">
+        <!-- Top Header -->
+        <div class="top-header py-2">
+            <div class="container d-flex justify-content-between align-items-center flex-wrap text-light small">
+                <div>
+                    <a href="https://maps.google.com?q=123+Learning+Street+City" target="_blank"
+                        class="text-light text-decoration-none">
+                        <i class="bi bi-geo-alt"></i> 123 Learning Street, City
+                    </a> |
+                    <a href="mailto:info@brightlearn.edu" class="text-light text-decoration-none">
+                        <i class="bi bi-envelope"></i> info@brightlearn.edu
+                    </a>
+                </div>
+                <div>
+                    Mon–Fri: 8:00 AM – 4:00 PM |
+                    <a href="https://facebook.com" target="_blank" class="text-light ms-2"><i
+                            class="bi bi-facebook"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="text-light ms-2"><i
+                            class="bi bi-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="text-light ms-2"><i
+                            class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light main-navbar py-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="#home">
+                    <img src="./images/logo.png" alt="School Logo" height="40" class="me-2" />
+                    BrightLearn School
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-label="Toggle navigation">
+                    <i class="bi bi-list text-accent fs-2"></i>
+                </button>
+
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#faculty">Faculty</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#subjects">Subjects</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 150px;">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center flex-column-reverse flex-md-row">
+                    <!-- Left: Text Content -->
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="hero-subtitle">Lorem ipsum dolor sit.</p>
+                        <h1 class="hero-title">Welcome to <span>BrightLearn School</span></h1>
+                        <p class="hero-subtitle">Empowering young minds with knowledge, creativity, and confidence for a
+                            brighter tomorrow.</p>
+                        <a href="#admission" class="btn btn-primary mt-3">Enroll Now</a>
+                    </div>
+
+                    <!-- Right: Image -->
+                    <div class="col-md-6 text-center mb-4 mb-md-0">
+                        <img src="./images/hero-students.png" alt="Students learning" class="img-fluid hero-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision Section -->
+        <section id="vision" class="vision-section text-center text-light py-5">
+            <div class="container">
+                <div class="vision-content mx-auto" style="max-width: 800px;">
+                    <h2 class="fw-bold display-6 mb-3">Our Vision</h2>
+                    <p class="lead">
+                        At <strong>BrightLearn School</strong>, we envision a world where every child
+                        discovers their unique potential through creativity, critical thinking,
+                        and compassion. We aim to nurture lifelong learners who lead with integrity,
+                        empathy, and excellence.
+                    </p>
+                    <p class="small opacity-75 mt-3">
+                        Our mission is to empower students with knowledge and values to create a brighter tomorrow.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Faculty Section -->
+        <section id="faculty" class="faculty-section py-5 bg-light">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold display-6 mb-3">Our Faculty</h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 600px;">
+                        Meet our passionate educators who inspire, guide, and nurture every student’s love for learning.
+                    </p>
+                </div>
+
+                <!-- Faculty Grid -->
+                <div class="row g-4">
+                    <!-- Faculty Member 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="./images/teacher.jpg" class="card-img-top" alt="Teacher 1">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold text-dark">Mrs. Sarah Johnson</h5>
+                                <p class="text-primary mb-1">Mathematics</p>
+                                <p class="card-text text-muted small">
+                                    Mrs. Johnson believes in making math engaging and fun, encouraging students to think
+                                    critically and creatively.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Faculty Member 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="./images/teacher.jpg" class="card-img-top" alt="Teacher 2">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold text-dark">Mr. David Patel</h5>
+                                <p class="text-primary mb-1">Science</p>
+                                <p class="card-text text-muted small">
+                                    Mr. Patel inspires curiosity and hands-on learning, helping students connect
+                                    scientific concepts with real-world experiences.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Faculty Member 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="./images/teacher.jpg" class="card-img-top" alt="Teacher 3">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold text-dark">Ms. Emily Chen</h5>
+                                <p class="text-primary mb-1">English Language</p>
+                                <p class="card-text text-muted small">
+                                    Ms. Chen emphasizes communication and creativity, encouraging students to express
+                                    themselves confidently through writing and speech.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Admission Section -->
+        <section id="admission" class="admission-section py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="container">
+                        <h2 class="fw-bold display-6 text-light mb-3">Admission Form</h2>
+                        <p class="lead text-light mx-auto" style="max-width: 600px;">
+                            Join <span class="fw-semibold">BrightLearn School</span> and begin your journey of
+                            lifelong learning.
+                        </p>
+                    </div>
+                </div>
+
+
+                <!-- Admission Form -->
+                <form id="admissionForm" class="p-4 rounded shadow-sm bg-white mx-auto border border-light-subtle"
+                    style="max-width: 700px;">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label text-light">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-light">Date of Birth</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-light">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-light">Contact Number</label>
+                            <input type="tel" class="form-control" placeholder="Enter contact number" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label text-light">Grade Level Applying For</label>
+                            <select class="form-select" required>
+                                <option value="">Select Grade</option>
+                                <option>Kindergarten</option>
+                                <option>Grade 1</option>
+                                <option>Grade 2</option>
+                                <option>Grade 3</option>
+                                <option>Grade 4</option>
+                                <option>Grade 5</option>
+                                <option>Grade 6</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label text-light">Address</label>
+                            <textarea class="form-control" rows="3" placeholder="Enter your address"
+                                required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary px-5">Submit Application</button>
+                    </div>
+                    <!-- Acknowledgement Message -->
+                    <div id="ackMsg" class="alert alert-success mt-4 text-center d-none" role="alert">
+                        Thank you for applying! Please prepare for your admission test.
+                        <br> You will receive further information via email.
+                    </div>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Subjects Section -->
+        <section id="subjects" class="subjects-section py-5 bg-light">
+            <div class="container text-center">
+                <h2 class="fw-bold section-title mb-3">Subjects Offered</h2>
+                <p class="section-subtitle mb-5">
+                    BrightLearn School offers a broad and balanced curriculum designed to inspire curiosity and
+                    excellence.
+                </p>
+
+                <div class="row g-4">
+                    <!-- Subject 1 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-book-half fs-1 clr-2 mb-3"></i>
+                                <h5 class="card-title fw-semibold">English Language</h5>
+                                <p class="card-text text-muted">
+                                    Develops communication, reading, and writing skills through literature and creative
+                                    expression.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Subject 2 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-calculator fs-1 clr-3 mb-3"></i>
+                                <h5 class="card-title fw-semibold">Mathematics</h5>
+                                <p class="card-text text-muted">
+                                    Builds logical thinking and problem-solving abilities through engaging, practical
+                                    lessons.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Subject 3 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-globe2 fs-1 clr-1 mb-3"></i>
+                                <h5 class="card-title fw-semibold">Science</h5>
+                                <p class="card-text text-muted">
+                                    Encourages curiosity and experimentation to understand the natural world around us.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Subject 4 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-brush fs-1 text-warning mb-3"></i>
+                                <h5 class="card-title fw-semibold">Arts & Crafts</h5>
+                                <p class="card-text text-muted">
+                                    Sparks creativity and imagination through hands-on artistic expression.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Subject 5 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-laptop fs-1 text-info mb-3"></i>
+                                <h5 class="card-title fw-semibold">Computer Studies</h5>
+                                <p class="card-text text-muted">
+                                    Teaches digital literacy and problem-solving with modern technology tools.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Subject 6 -->
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-people fs-1 text-danger mb-3"></i>
+                                <h5 class="card-title fw-semibold">Social Studies</h5>
+                                <p class="card-text text-muted">
+                                    Builds understanding of communities, cultures, and history to promote responsible
+                                    citizenship.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer-section text-light pt-5 pb-3 mt-5">
+            <div class="container">
+                <div class="row gy-4">
+                    <!-- Column 1: Logo & About -->
+                    <div class="col-12 col-md-4">
+                        <div class="d-flex align-items-center mb-2">
+                            <img src="./images/logo.png" alt="BrightLearn Logo" height="40" class="me-2" />
+                            <h5 class="fw-bold mb-0 text-white">BrightLearn School</h5>
+                        </div>
+                        <p class="small text-light opacity-75">
+                            Nurturing young minds with knowledge, creativity, and confidence to build a brighter
+                            tomorrow.
+                        </p>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-6 col-md-4">
+                        <h6 class="fw-semibold mb-3 text-white">Quick Links</h6>
+                        <ul class="list-unstyled small">
+                            <li><a href="#home" class="footer-link">Home</a></li>
+                            <li><a href="#admission" class="footer-link">Admission</a></li>
+                            <li><a href="#faculty" class="footer-link">Faculty</a></li>
+                            <li><a href="#vision" class="footer-link">Vision</a></li>
+                            <li><a href="#subjects" class="footer-link">Subjects</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Contact Info -->
+                    <div class="col-6 col-md-4">
+                        <h6 class="fw-semibold mb-3 text-white">Contact Us</h6>
+
+                        <p class="small mb-1">
+                            <i class="bi bi-geo-alt"></i>
+                            <a href="https://maps.google.com?q=123+Learning+Street,+City" target="_blank"
+                                class="footer-link">
+                                123 Learning Street, City
+                            </a>
+                        </p>
+
+                        <p class="small mb-1">
+                            <i class="bi bi-envelope"></i>
+                            <a href="mailto:info@brightlearn.edu" class="footer-link">
+                                info@brightlearn.edu
+                            </a>
+                        </p>
+
+                        <p class="small mb-3">
+                            <i class="bi bi-telephone"></i>
+                            <a href="tel:+923038889898" class="footer-link">
+                                +92 303 8889898
+                            </a>
+                        </p>
+
+                        <div class="mt-2">
+                            <a href="https://facebook.com" target="_blank" class="social-link me-2"><i
+                                    class="bi bi-facebook"></i></a>
+                            <a href="https://twitter.com" target="_blank" class="social-link me-2"><i
+                                    class="bi bi-twitter"></i></a>
+                            <a href="https://instagram.com" target="_blank" class="social-link"><i
+                                    class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <hr class="mt-4 mb-3 border-light opacity-25" />
+
+                <!-- Bottom Text -->
+                <div class="text-center small opacity-75">
+                    © Tayyaba Sheikh. All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+
+
+
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
